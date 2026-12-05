@@ -4,7 +4,7 @@ type Resource = {
   minutes: number;
 };
 const resources: Resource[] = [
-  { id: 1, title: "id1", minutes: 10 },
+  { id: 1, title: "id45", minutes: 10 },
   { id: 2, title: "id2", minutes: 20 },
   { id: 3, title: "id3", minutes: 30 },
 ];
